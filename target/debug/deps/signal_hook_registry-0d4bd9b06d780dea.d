@@ -1,0 +1,7 @@
+/Users/pablofranciscomendozavargas/Desktop/Rust/Backend/mini-api-project/target/debug/deps/signal_hook_registry-0d4bd9b06d780dea.d: /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/lib.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/half_lock.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/vec_map.rs
+
+/Users/pablofranciscomendozavargas/Desktop/Rust/Backend/mini-api-project/target/debug/deps/libsignal_hook_registry-0d4bd9b06d780dea.rmeta: /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/lib.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/half_lock.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/vec_map.rs
+
+/Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/lib.rs:
+/Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/half_lock.rs:
+/Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/signal-hook-registry-1.4.8/src/vec_map.rs:

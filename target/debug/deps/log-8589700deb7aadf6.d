@@ -1,0 +1,8 @@
+/Users/pablofranciscomendozavargas/Desktop/Rust/Backend/mini-api-project/target/debug/deps/log-8589700deb7aadf6.d: /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/lib.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/macros.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/serde.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/__private_api.rs
+
+/Users/pablofranciscomendozavargas/Desktop/Rust/Backend/mini-api-project/target/debug/deps/liblog-8589700deb7aadf6.rmeta: /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/lib.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/macros.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/serde.rs /Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/__private_api.rs
+
+/Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/lib.rs:
+/Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/macros.rs:
+/Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/serde.rs:
+/Users/pablofranciscomendozavargas/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.30/src/__private_api.rs:
